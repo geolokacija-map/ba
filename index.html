@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Maps Pro | Profesionalna optimizacija</title>
+  <meta name="description" content="Profesionalno kreiranje i optimizacija poslovnog profila na Google Maps. Više vidljivosti, povjerenja i poziva.">
+  <style>
+    :root{--blue:#2563eb;--dark:#0f172a;--muted:#64748b;--light:#f8fafc;--line:#e2e8f0;--green:#16a34a}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,Arial,sans-serif;color:var(--dark);line-height:1.6;background:#fff}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .navin{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-size:21px;font-weight:800;letter-spacing:-.5px}.logo span{color:var(--blue)}
+    .navlinks{display:flex;gap:28px;font-size:14px;font-weight:600}
+    .btn{display:inline-block;background:var(--blue);color:white;padding:13px 21px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+    .btn:hover{opacity:.9}.btn.outline{background:white;color:var(--blue);border:1px solid #bfdbfe}
+    .hero{padding:88px 0 72px;background:linear-gradient(180deg,#eff6ff 0%,#fff 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}
+    .eyebrow{display:inline-block;background:#dbeafe;color:#1d4ed8;padding:7px 12px;border-radius:999px;font-size:13px;font-weight:800;margin-bottom:18px}
+    h1{font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-2.8px;margin-bottom:22px}
+    .hero p{font-size:19px;color:var(--muted);max-width:650px;margin-bottom:30px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .map-card{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 20px 60px rgba(15,23,42,.10)}
+    .map-top{display:flex;gap:12px;align-items:center;margin-bottom:20px}.pin{font-size:35px}
+    .stars{color:#f59e0b;letter-spacing:2px}.map-lines{display:grid;gap:12px;margin-top:18px}
+    .line{height:13px;background:#e2e8f0;border-radius:99px}.line.short{width:62%}.line.mid{width:80%}
+    section{padding:78px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+    .section-head h2{font-size:38px;line-height:1.15;letter-spacing:-1.4px;margin-bottom:12px}.section-head p{color:var(--muted)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .feature{padding:28px;border:1px solid var(--line);border-radius:16px;background:#fff}
+    .icon{font-size:28px;margin-bottom:14px}.feature h3{margin-bottom:7px}.feature p{color:var(--muted);font-size:15px}
+    .dark{background:var(--dark);color:#fff}.dark .section-head p{color:#cbd5e1}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+    .stat strong{display:block;font-size:42px}.stat span{color:#cbd5e1}
+    .pricing{background:var(--light)}
+    .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+    .price{background:white;border:1px solid var(--line);border-radius:18px;padding:30px;position:relative}
+    .price.popular{border:2px solid var(--blue);box-shadow:0 16px 40px rgba(37,99,235,.12)}
+    .badge{position:absolute;right:18px;top:18px;background:var(--blue);color:#fff;padding:5px 9px;border-radius:999px;font-size:11px;font-weight:800}
+    .price h3{font-size:22px}.amount{font-size:38px;font-weight:900;margin:12px 0 20px}.amount small{font-size:15px;color:var(--muted);font-weight:500}
+    .price ul{list-style:none;display:grid;gap:10px;margin-bottom:25px;color:#475569;font-size:14px}.price li::before{content:"✓";color:var(--green);font-weight:900;margin-right:8px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+    .contact h2{font-size:40px;line-height:1.15;margin-bottom:15px}.contact p{color:var(--muted);margin-bottom:22px}
+    form{display:grid;gap:12px}.input{width:100%;padding:14px;border:1px solid var(--line);border-radius:10px;font:inherit}.input:focus{outline:2px solid #bfdbfe;border-color:var(--blue)}
+    textarea{min-height:120px;resize:vertical}.notice{font-size:13px;color:var(--muted)}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){.navlinks{display:none}.hero-grid,.contact{grid-template-columns:1fr}.features,.prices,.stats{grid-template-columns:1fr}.hero{padding-top:55px}section{padding:60px 0}h1{letter-spacing:-1.8px}.section-head h2,.contact h2{font-size:32px}}
+  </style>
+</head>
+<body>
+<nav>
+  <div class="container navin">
+    <a class="logo" href="#">MAPS<span>PRO</span></a>
+    <div class="navlinks"><a href="#usluge">Usluge</a><a href="#paketi">Paketi</a><a href="#kontakt">Kontakt</a></div>
+    <a class="btn" href="#kontakt">Zatraži ponudu</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">PROFESIONALNA GOOGLE MAPS OPTIMIZACIJA</span>
+      <h1>Budite tamo gdje vas kupci traže.</h1>
+      <p>Uredite i optimizujte svoj poslovni profil na Google Maps tako da ostavite profesionalan prvi utisak, povećate vidljivost i olakšate kupcima da vas pronađu.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#paketi">Pogledaj pakete</a>
+        <a class="btn outline" href="#kontakt">Kontaktirajte nas</a>
+      </div>
+    </div>
+    <div class="map-card">
+      <div class="map-top"><div class="pin">📍</div><div><strong>Vaš poslovni profil</strong><div class="stars">★★★★★</div></div></div>
+      <div class="map-lines"><div class="line"></div><div class="line mid"></div><div class="line short"></div><div class="line"></div></div>
+      <div style="margin-top:22px;padding:14px;background:#f8fafc;border-radius:12px;font-size:14px;color:#475569">✓ Optimizovan opis &nbsp; ✓ Kategorije &nbsp; ✓ Fotografije &nbsp; ✓ Lokacija</div>
+    </div>
+  </div>
+</header>
+
+<section id="usluge">
+  <div class="container">
+    <div class="section-head"><h2>Više od običnog Google profila</h2><p>Kompletna optimizacija ključnih elemenata koji utiču na profesionalan izgled i lokalnu vidljivost vašeg poslovanja.</p></div>
+    <div class="features">
+      <div class="feature"><div class="icon">🎯</div><h3>Precizna optimizacija</h3><p>Kategorije, opis, usluge i informacije podešavamo tako da profil jasno predstavi ono što nudite.</p></div>
+      <div class="feature"><div class="icon">📸</div><h3>Profesionalan izgled</h3><p>Uređujemo sadržaj profila i preporučujemo fotografije koje stvaraju povjerenje kod potencijalnih kupaca.</p></div>
+      <div class="feature"><div class="icon">📈</div><h3>Fokus na rezultate</h3><p>Pratimo napredak i identifikujemo mogućnosti za dalju optimizaciju i održavanje profila.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="container">
+    <div class="section-head"><h2>Zašto je Google Maps važan?</h2><p>Kada korisnik traži proizvod ili uslugu u vašoj blizini, vaš profil je često jedan od prvih kontakata sa vašim biznisom.</p></div>
+    <div class="stats">
+      <div class="stat"><strong>📍</strong><span>Budite lakše pronađeni</span></div>
+      <div class="stat"><strong>⭐</strong><span>Izgradite više povjerenja</span></div>
+      <div class="stat"><strong>📞</strong><span>Olakšajte poziv i kontakt</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="paketi" class="pricing">
+  <div class="container">
+    <div class="section-head"><h2>Izaberite paket</h2><p>Jednostavna ponuda za različite potrebe vašeg poslovanja.</p></div>
+    <div class="prices">
+      <div class="price"><h3>START</h3><div class="amount">299 KM</div><ul><li>Kreiranje ili osnovna optimizacija profila</li><li>Osnovne poslovne informacije</li><li>Kategorija i usluge</li><li>Osnovne preporuke</li></ul><a class="btn" href="#kontakt">Zatraži paket</a></div>
+      <div class="price popular"><span class="badge">NAJTRAŽENIJI</span><h3>PRO</h3><div class="amount">399 KM</div><ul><li>Kompletna optimizacija profila</li><li>SEO opis i ključne informacije</li><li>Optimizacija kategorija i usluga</li><li>Fotografije i sadržaj</li><li>Struktura profila za bolji prvi utisak</li></ul><a class="btn" href="#kontakt">Zatraži paket</a></div>
+      <div class="price"><h3>PREMIUM</h3><div class="amount">699 KM <small>+ 99 KM/mj</small></div><ul><li>Sve iz PRO paketa</li><li>Napredna optimizacija</li><li>Kontinuirano održavanje</li><li>Praćenje i preporuke</li><li>Mjesečna podrška</li></ul><a class="btn" href="#kontakt">Zatraži paket</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="container contact">
+    <div>
+      <h2>Spremni da unaprijedite svoj profil?</h2>
+      <p>Pošaljite nam osnovne informacije o vašem biznisu. Javit ćemo vam se sa prijedlogom i preporukom odgovarajućeg paketa.</p>
+      <p><strong>📱 Viber / WhatsApp:</strong> +387 XX XXX XXX<br><strong>✉️ Email:</strong> vas@email.com</p>
+    </div>
+    <form onsubmit="sendMail(event)">
+      <input class="input" id="name" placeholder="Ime i prezime / naziv firme" required>
+      <input class="input" id="phone" placeholder="Telefon" required>
+      <input class="input" id="business" placeholder="Naziv biznisa">
+      <textarea class="input" id="message" placeholder="Napišite nam šta vam je potrebno"></textarea>
+      <button class="btn" type="submit">Pošalji upit</button>
+      <div class="notice">Klikom na dugme otvara se vaš email program sa pripremljenom porukom.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot"><span>© 2026 MAPSPRO. Sva prava zadržana.</span><span>Google Maps optimizacija • BiH</span></div>
+</footer>
+
+<script>
+function sendMail(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value;
+  const phone=document.getElementById('phone').value;
+  const business=document.getElementById('business').value;
+  const message=document.getElementById('message').value;
+  const subject=encodeURIComponent('Upit za Google Maps optimizaciju');
+  const body=encodeURIComponent(`Ime/naziv: ${name}\nTelefon: ${phone}\nBiznis: ${business}\n\nPoruka:\n${message}`);
+  window.location.href=`mailto:vas@email.com?subject=${subject}&body=${body}`;
+}
+</script>
+</body>
+</html>
